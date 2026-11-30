@@ -1,0 +1,139 @@
+/************** структура шаблона *****************
+* id=menu_left - левое меню, описывается и в st.css
+	- id=divMenuBarleft - div
+		- id=left-notswap-menu - div
+
+			.free  - элементы меню без подменю
+			.closed - закрытые элементы меню
+			.open - открытый пункт меню
+
+			Структура меню:
+			UL LI
+				UL LI
+					Ul LI /LI /UL
+				/LI /UL
+			/LI /UL
+
+**************************************************
+!!! все фоны должны находиться в папке pic !!!
+**************************************************/
+
+/************ Структура для меню ****************/
+#menu_left{}
+#divMenuBarleft{
+padding:0;
+text-align:left;
+margin-left:0;
+}
+#left-swap-menu {
+	width: 200px;
+	margin-top: 10px;
+}
+/********* основное меню *****************/
+#left-swap-menu ul{
+	list-style-type: none;
+	margin: 0;
+    padding: 5px;
+}
+#left-swap-menu li{
+	padding: 0;
+	margin:5px;
+    /*padding-right: 5px;
+    padding-left: 5px;*/
+}
+#left-swap-menu li a{
+    /*background-image: url(pic/dotssm.png);*/
+    background-position: left;
+    background-repeat: no-repeat;
+	display: block;
+    font-size: 12pt;
+	color: #786766;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 5px 10px 5px 25px;
+	margin-top: 5px;
+    text-align: left;
+}
+#left-swap-menu li a:hover{
+ 	color: #483d3c;
+}
+#left-swap-menu li a#left-current{
+ 	color: #483d3c;
+}
+#left-swap-menu .free a { }
+#left-swap-menu .closed a { }
+#left-swap-menu .open a {  }
+#left-swap-menu .free a:hover {  }
+#left-swap-menu .closed a:hover {}
+#left-swap-menu .open a:hover { }
+#left-swap-menu .free a#left-current { }
+#left-swap-menu .closed a#left-current {}
+#left-swap-menu .open a#left-current {}
+/********* подменю 1 уровня *****************/
+#left-swap-menu li ul{
+	padding: 0;
+}
+#left-swap-menu li li{
+	margin: 0;
+  	padding: 0 5px 0 35px;
+}
+#left-swap-menu li li a{
+    background-image: none;
+	padding: 1px;
+	font-size: 10pt;
+    border: 0;
+  white-space: normal;
+}
+#left-swap-menu li li a:hover{
+}
+#left-swap-menu li li a#left-current{
+}
+#left-swap-menu li .free a {
+}
+#left-swap-menu li .closed a {
+}
+#left-swap-menu li .open a {
+}
+#left-swap-menu li .free a:hover {
+}
+#left-swap-menu li .closed a:hover {
+}
+#left-swap-menu li .open a:hover {
+}
+#left-swap-menu li .free a#left-current {
+}
+#left-swap-menu li .closed a#left-current {
+}
+#left-swap-menu li .open a#left-current {
+}
+
+/********* подменю 2 уровня *****************/
+#left-swap-menu li li ul{}
+#left-swap-menu li li li{}
+#left-swap-menu li li li a{}
+#left-swap-menu li li li a:hover{
+}
+#left-swap-menu li li li a#left-current{
+}
+#left-swap-menu li li .free a {
+}
+#left-swap-menu li li .closed a {
+}
+#left-swap-menu li li .open a {
+}
+#left-swap-menu li li .free a:hover {
+}
+#left-swap-menu li li .closed a:hover {
+}
+#left-swap-menu li li .open a:hover {
+}
+#left-swap-menu li li .free a#left-current {
+}
+#left-swap-menu li li .closed a#left-current {
+}
+#left-swap-menu li li .open a#left-current {
+}
+/*************** НЕ МЕНЯЕМОЕ ****************/
+#left-swap-menu .open ul{display:block;}
+#left-swap-menu .closed_l ul, #left-swap-menu  li .closed_l ul, #left-swap-menu  li li .closed_l ul{display:none;}
+#left-swap-menu .closed_l ul, #left-swap-menu  .closed2_l ul, #left-swap-menu .closed3_l ul{display:none;}

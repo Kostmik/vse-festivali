@@ -1,0 +1,1416 @@
+<html>
+<head>
+  <meta http-equiv='Content-Type' content='text/html; charset=utf-8'>
+  <title>Все фестивали и конкурсы в одном месте - План мероприятий</title>
+  <!-- Подключение внешних стилей и скриптов -->
+  <link rel='STYLESHEET' type='text/css' href='scin/reset.css'>
+  <link rel='STYLESHEET' type='text/css' href='st.css'>
+  <link rel='STYLESHEET' type='text/css' href='scin/pages.css'>
+  <link rel='STYLESHEET' type='text/css' href='scin/teg.css'>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel='STYLESHEET' type='text/css' href='scin/swap-menu-left.css'>
+  <link rel='STYLESHEET' type='text/css' href='scin/middle-menu.css'>
+  <script language='JavaScript' src='menus.js'></script>
+  <script language='JavaScript' src="jquery-latest.js"></script>
+  <script language='JavaScript' src="jquery/jquery.cookie.js"></script>
+  <script language='JavaScript' src="usecookie.js"></script>
+  <link rel='stylesheet' type='text/css' href='usecookie.css'>
+
+  <!-- === ОПТИМИЗАЦИЯ: СТИЛИ ВЫНЕСЕНЫ СЮДА === -->
+  <style type='text/css'>
+    /* Общие стили для таблицы */
+    .fest-table {
+      border-color: #cfcfcf;
+      border-collapse: collapse;
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .fest-table td {
+      padding: 5px;
+      vertical-align: middle;
+      text-align: center;
+      border: 1px solid #cfcfcf;
+    }
+    /* Заголовки таблицы */
+    .fest-header {
+      color: #008000;
+      font-size: 14pt;
+      font-weight: bold;
+      background-color: transparent;
+    }
+    /* Ячейки с месяцем и датой */
+    .fest-date {
+      background-color: #feffff;
+      font-size: 12pt;
+      font-weight: bold;
+      width: 100px;
+    }
+    /* Ячейки с названием (красный цвет) */
+    .fest-title {
+      font-size: 12pt;
+      line-height: 1.4;
+    }
+    .fest-title strong {
+      color: #ff0000;
+    }
+    /* Город (синий цвет) */
+    .fest-city {
+      color: #0000ff;
+      font-weight: bold;
+      display: block;
+      margin-top: 5px;
+    }
+    /* Контакты */
+    .fest-contacts {
+      font-size: 11pt;
+      line-height: 1.4;
+    }
+    /* Кнопка положения */
+    .fest-pos img {
+      border: 0;
+      margin-top: 5px;
+    }
+    /* Навигация по месяцам */
+    .month-nav {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+    .month-nav img {
+      border: 0;
+      margin: 2px;
+    }
+  </style>
+
+  <script language='JavaScript'>
+    function testAffixLink(obj){if(obj.href.search('fil'+'e://')>=0){obj.href = 'https://js.edusite.ru/noinet.html'}}
+  </script>
+  <script type="text/javascript">
+    function downloadBoth() {
+      const link1 = document.createElement('a');
+      link1.href = 'DswMedia/гранднадежда.doc';
+      link1.download = 'гранднадежда.doc';
+      const link2 = document.createElement('a');
+      link2.href = 'DswMedia/хореография.doc';
+      link2.download = 'хореография.doc';
+      document.body.appendChild(link1); link1.click(); document.body.removeChild(link1);
+      document.body.appendChild(link2); link2.click(); document.body.removeChild(link2);
+    }
+  </script>
+</head>
+
+<body onload='parseStylesheets();'>
+<center>
+  <table id="main" class="main" style="HEIGHT: 100%; WIDTH: 1200px" cellspacing="0" cellpadding="0" border="0">
+    <tbody>
+    <!-- Меню и шапка (без изменений) -->
+    <tr class="gormenu"><td id="menu_top" colspan="2"></td></tr>
+    <tr>
+      <td colspan="2">
+        <table class="head-td" style="HEIGHT: 50px" cellspacing="0" cellpadding="0" width="100%"><tbody><tr><td style="DISPLAY: block" valign="bottom"></td></tr></tbody></table>
+      </td>
+    </tr>
+    <tr>
+      <td class="head" style="WIDTH: 230px" valign="bottom"></td>
+      <td id="head-td-2">
+        <table height="250" cellspacing="0" cellpadding="0" width="100%"><tbody><tr><td id="zagol" style="MIN-HEIGHT: 100px"><div id="name_div">
+          <p><font color="#800000" size="4">проект Сергея Гончарова</font></p>
+          <p align="center"><font face="Monotype Corsiva"><font size="7"><font color="#ffffff"><em>ВСЕ&nbsp; ФЕСТИВАЛИ <br></em></font><font color="#ffffff"><em>И КОНКУРСЫ</em></font></font></font></p>
+          <p align="right"><font color="#800040" size="4">призовой фонд фестивалей 500 000 рублей</font></p>
+        </div></td></tr></tbody></table>
+      </td>
+    </tr>
+    <!-- === ВЕРХНЕЕ МЕНЮ === -->
+    <tr class="gormenu">
+      <td id="search">
+        <form onsubmit="search_text();return false;" name="frm_s">
+          <div id="l_search">&nbsp;</div></form></td>
+      <td id="menu_middle">
+        <div id="middle-menu-structure">
+          <ul class="one">
+            <li>
+              <h5><a lang="a1" class="one" href="p33aa1.html" page="33">Новости</a></h5></li></ul>
+          <ul class="one">
+            <li>
+              <h5><a lang="a1" id="middle-current" class="one" href="p3aa1.html" page="3">План мероприятий и положения</a></h5></li></ul>
+          <ul class="one">
+            <li>
+              <h5><a lang="a1" class="one" href="p2aa1.html" page="2">Контакты</a></h5></li></ul></div></td></tr>
+
+    <!-- === ЛЕВОЕ МЕНЮ === -->
+    <tr>
+      <td id="left" valign="top">
+        <table height="100%" cellspacing="0" cellpadding="0">
+          <tbody>
+          <tr>
+            <td id="menu_left">
+              <div id="divMenuBarLeft">
+                <div id="left-swap-menu">
+                  <ul>
+                    <li class="free_l">
+                      <table cellspacing="0" cellpadding="0" width="100%">
+                        <tbody>
+                        <tr>
+                          <td><a lang="a1" href="p1aa1.html" page="1">Главная</a></td></tr></tbody></table></li>
+                    <li class="free_l">
+                      <table cellspacing="0" cellpadding="0" width="100%">
+                        <tbody>
+                        <tr>
+                          <td><a lang="a1" href="p33aa1.html" page="33">Новости</a></td></tr></tbody></table></li>
+                    <li class="free_l">
+                      <table cellspacing="0" cellpadding="0" width="100%">
+                        <tbody>
+                        <tr>
+                          <td><a lang="a1" id="left-current" href="p3aa1.html" page="3">План мероприятий и положения</a></td></tr></tbody></table></li>
+                    <li id="p4" class="closed_l">
+                      <table cellspacing="0" cellpadding="0" width="100%">
+                        <tbody>
+                        <tr>
+                          <td><a onclick="menu_swapClass(1,'p4','open_l','closed_l','li');" lang="a1" href="p6aa1.html" page="6">Все фестивали</a></td></tr></tbody></table>
+                      <ul>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p6aa1.html" page="6">Информ-класс</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p34aa1.html" page="34">Арт-Караван</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p14aa1.html" page="14">Весенний Гранд</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p15aa1.html" page="15">Гранд Дебют</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p16aa1.html" page="16">Гранд Мечты</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p17aa1.html" page="17">Гранд Надежда</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p21aa1.html" page="21">Жемчужный Берег</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p22aa1.html" page="22">Звезда Удачи</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p5aa1.html" page="5">Звездный Олимп</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p23aa1.html" page="23">Звездный Путь</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p7aa1.html" page="7">Музыкальная Феерия</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p8aa1.html" page="8">Музыкальные Капитоши</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p24aa1.html" page="24">Музыкальный Пьедестал</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p9aa1.html" page="9">Музыкальный Шторм</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p20aa1.html" page="20">Мы дети твои, Россия</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p10aa1.html" page="10">Новое Поколение</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p18aa1.html" page="18">Осенний Гранд</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p25aa1.html" page="25">О спорт, ты жизнь</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p36aa1.html" page="36">Подмастерье</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p11aa1.html" page="11">Полет Фантазии</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p26aa1.html" page="26">Ритмы планеты</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p19aa1.html" page="19">Рождественский Гранд</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p12aa1.html" page="12">Солнце Адриатики</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p37aa1.html" page="37">Спорт как искусство</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p29aa1.html" page="29">Юное Дарование Московии</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p13aa1.html" page="13">Юные Таланты</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p38aa1.html" page="38">Я-мегазвезда!</a></td></tr></tbody></table></li>
+                        <li class="free2_l">
+                          <table cellspacing="0" cellpadding="0" width="100%">
+                            <tbody>
+                            <tr>
+                              <td><a lang="a1" href="p28aa1.html" page="28">Я, Ты, Он, Она</a></td></tr></tbody></table></li></ul></li>
+                    <li class="free_l">
+                      <table cellspacing="0" cellpadding="0" width="100%">
+                        <tbody>
+                        <tr>
+                          <td><a lang="a1" href="p32aa1.html" page="32">Жюри</a></td></tr></tbody></table></li>
+                    <li class="free_l">
+                      <table cellspacing="0" cellpadding="0" width="100%">
+                        <tbody>
+                        <tr>
+                          <td><a lang="a1" href="p4aa1.html" page="4">Наши друзья</a></td></tr></tbody></table></li>
+                    <li class="free_l">
+                      <table cellspacing="0" cellpadding="0" width="100%">
+                        <tbody>
+                        <tr>
+                          <td><a lang="a1" href="p31aa1.html" page="31">Отзывы</a></td></tr></tbody></table></li>
+                    <li class="free_l">
+                      <table cellspacing="0" cellpadding="0" width="100%">
+                        <tbody>
+                        <tr>
+                          <td><a lang="a1" href="p2aa1.html" page="2">Контакты</a></td></tr></tbody></table></li></ul>
+                  <div></div></div></div></td></tr>
+          <tr>
+            <td id="anons_1">
+              <div class="anons_text" height="100%">
+                <p align="center"><font color="#800040" size="3"><strong>организация и проведение конкурсов-фестивалей, <br>мастер классов, семинаров</strong></font></p>
+                <p align="center"><strong><font color="#800040"></font></strong>&nbsp;</p>
+                <p align="center"><strong><font color="#800040"></font></strong>&nbsp;</p>
+                <p align="center">&nbsp;</p>
+                <p align="center">&nbsp;</p>
+                <p align="center"><strong><font color="#800040"></font></strong>&nbsp;</p>
+                <p align="center"><strong><font color="#800040"></font></strong>&nbsp;</p>
+                <p align="center">&nbsp;</p>
+                <p align="center">&nbsp;</p>
+                </div></td></tr></tbody></table></td>
+
+      <!-- === ОСНОВНОЙ КОНТЕНТ === -->
+      <td id="content">
+        <table height="100%" cellspacing="0" cellpadding="0" width="100%" border="0"><tbody>
+        <tr><td id="link" valign="top" colspan="2"><a name="top"></a></td></tr>
+        <tr><td id="pagename" colspan="2"><h1 class="pagename_div"><p align="center"><font color="#0000a0">План мероприятий на сезон 2026 - 2027</font></p></h1></td></tr>
+        <tr><td id="text" style="HEIGHT: 100%"><div id="text_div">
+
+          <!-- Навигация по месяцам -->
+          <p class="month-nav">
+            <a href="p3aa1.html#сентябрь"><img src="images/p3_sentyabr-.jpg" width="150" height="38" alt="Сентябрь"></a>
+            <a href="p3aa1.html#октябрь"><img src="images/p3_oktyabr-.jpg" width="150" height="38" alt="Октябрь"></a>
+            <a href="p3aa1.html#ноябрь"><img src="images/p3_noyabr-.jpg" width="150" height="37" alt="Ноябрь"></a>
+            <a href="p3aa1.html#декабрь"><img src="images/p3_dekabr-.jpg" width="150" height="38" alt="Декабрь"></a>
+            <a href="p3aa1.html#январь"><img src="images/p3_yanvar-.jpg" width="150" height="38" alt="Январь"></a>
+            <a href="p3aa1.html#февраль"><img src="images/p3_fevral-.jpg" width="150" height="37" alt="Февраль"></a>
+            <a href="p3aa1.html#март"><img src="images/p3_mart.jpg" width="150" height="38" alt="Март"></a>
+            <a href="p3aa1.html#апрель"><img src="images/p3_aprel-.jpg" width="150" height="38" alt="Апрель"></a>
+            <a href="p3aa1.html#май"><img src="images/p3_may.jpg" width="150" height="38" alt="Май"></a>
+            <a href="p3aa1.html#июнь"><img src="images/p3_iyun-.jpg" width="150" height="39" alt="Июнь"></a>
+          </p>
+
+          <!-- ТАБЛИЦА С ИСПОЛЬЗОВАНИЕМ КЛАССОВ -->
+          <table class="fest-table" cellpadding="3" cellspacing="0" border="1">
+            <colgroup>
+              <col width="10%"><col width="10%"><col width="20%"><col width="30%"><col width="30%">
+            </colgroup>
+            <tbody>
+            <!-- Шапка таблицы -->
+            <tr>
+              <td class="fest-header">МЕСЯЦ</td>
+              <td class="fest-header">ЧИСЛО</td>
+              <td class="fest-header">ЛОГОТИП</td>
+              <td class="fest-header">КОНКУРС - ФЕСТИВАЛЬ</td>
+              <td class="fest-header">КОНТАКТЫ</td>
+            </tr>
+
+            <!-- СЕНТЯБРЬ 12 -->
+            <tr>
+              <td class="fest-date">СЕНТЯБРЬ</td>
+              <td class="fest-date"><a name="сентябрь"></a>11</td>
+              <td><img src="images/p3_myidetitvoirossiya.jpg" width="200" height="141" alt="Мы дети твои, Россия" border="0"></td>
+              <td class="fest-title">
+                Всероссийский конкурс - фестиваль<br><strong>«МЫ ДЕТИ ТВОИ, РОССИЯ»</strong><br>
+                Проходящий под девизом<br><em>«Равные среди равных»</em>
+                <span class="fest-city">г. Краснодар</span>
+              </td>
+              <td class="fest-contacts">
+                Заявки принимаются по эл.почте<br>строго по установленной форме:<br>e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Контактные телефоны:<br>+7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/мдтркраснодар.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- СЕНТЯБРЬ 19 -->
+            <tr>
+              <td class="fest-date">СЕНТЯБРЬ</td>
+              <td class="fest-date">18</td>
+              <td><img src="images/p3_155rtold.jpg" width="200" height="188" alt="" border="0"></td>
+              <td class="fest-title">
+                Евразийский Международный конкурс - фестиваль<br><strong>«GRAND EURASIA»</strong>
+                <span class="fest-city">Абхазия<br>г. Гагра</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/грандевразиясен.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- СЕНТЯБРЬ 26 -->
+            <tr>
+              <td class="fest-date">СЕНТЯБРЬ</td>
+              <td class="fest-date">25</td>
+              <td><img src="images/p3_myidetitvoirossiya.jpg" width="200" height="141" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский конкурс - фестиваль<br><strong>«МЫ ДЕТИ ТВОИ, РОССИЯ»</strong><br>
+                Проходящий под девизом<br><em>«Равные среди равных»</em>
+                <span class="fest-city">г. Новосибирск</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/мдтрновосибирск.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ОКТЯБРЬ 3 -->
+            <tr>
+              <td class="fest-date">ОКТЯБРЬ</td>
+              <td class="fest-date"><a name="октябрь"></a>2</td>
+              <td><img src="images/p3_zvezda.jpg" width="200" height="167" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский многожанровый конкурс - фестиваль<br><strong>«ЗВЕЗДЫ РОССИИ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/звёздыроссии.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ОКТЯБРЬ 10 -->
+            <tr>
+              <td class="fest-date">ОКТЯБРЬ</td>
+              <td class="fest-date">9</td>
+              <td><img src="images/p3_orfey.jpg" width="200" height="198" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый Международный конкурс - фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                АРТ-ФЕСТИВАЛЬ<br><strong>«ЗОЛОТОЙ ОРФЕЙ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/золотойорфей.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ОКТЯБРЬ 17 -->
+            <tr>
+              <td class="fest-date">ОКТЯБРЬ</td>
+              <td class="fest-date">16</td>
+              <td><img src="images/p3_grandiskusstva.jpg" width="200" height="204" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный Многожанровый Конкурс-Фестиваль<br>для детей и педагогов<br><strong>«ГРАНД ИСКУССТВА»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/грандискусства.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ОКТЯБРЬ 17-19 (ШТОРМ) -->
+            <tr>
+              <td class="fest-date">ОКТЯБРЬ</td>
+              <td class="fest-date">16-18</td>
+              <td><img src="images/p3_muzyikal-nyiyshtorm.jpg" width="200" height="180" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«МУЗЫКАЛЬНЫЙ ШТОРМ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/pol-m-shtorm.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ОКТЯБРЬ 17-19 (НАДЕЖДА) -->
+            <tr>
+              <td class="fest-date">ОКТЯБРЬ</td>
+              <td class="fest-date">16-18</td>
+              <td><img src="images/p3_nrandnadejda.jpg" width="200" height="200" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«ГРАНД НАДЕЖДА»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/гранднадеждаокт.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ОКТЯБРЬ 24 -->
+            <tr>
+              <td class="fest-date">ОКТЯБРЬ</td>
+              <td class="fest-date">23</td>
+              <td><img src="images/p3_myidetitvoirossiya.jpg" width="200" height="141" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский конкурс - фестиваль<br><strong>«МЫ ДЕТИ ТВОИ, РОССИЯ»</strong><br>
+                Проходящий под девизом<br><em>«Равные среди равных»</em>
+                <span class="fest-city">г. Геленджик</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/мдтргеленджик.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- НОЯБРЬ 7 -->
+            <tr>
+              <td class="fest-date">НОЯБРЬ</td>
+              <td class="fest-date"><a name="ноябрь"></a>6</td>
+              <td><img src="images/p3_molodayarossiya.jpg" width="200" height="177" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский многожанровый конкурс - фестиваль<br><strong>«РОССИЯ МОЛОДАЯ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/россиямолодая.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- НОЯБРЬ 14 (СУПЕР ЗВЕЗДА) -->
+            <tr>
+              <td class="fest-date">НОЯБРЬ</td>
+              <td class="fest-date">13</td>
+              <td><img src="images/p3_zvezda-1-.jpg" width="200" height="201" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый Международный конкурс - фестиваль<br><strong>ЮНЫЕ ТАЛАНТЫ</strong><br>
+                АРТ-ФЕСТИВАЛЬ<br><strong>«СУПЕР - ЗВЕЗДА»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/суперзвезда.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- НОЯБРЬ 21 (ЗОЛОТОЙ ГРАНД) -->
+            <tr>
+              <td class="fest-date">НОЯБРЬ</td>
+              <td class="fest-date">20</td>
+              <td><img src="images/p3_grand.jpg" width="200" height="211" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный Многожанровый Конкурс-Фестиваль<br>для детей и педагогов<br><strong>«ЗОЛОТОЙ ГРАНД»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/золотойгранд.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- НОЯБРЬ 14-16 (ЮНОЕ ДАРОВАНИЕ) -->
+            <tr>
+              <td class="fest-date">НОЯБРЬ</td>
+              <td class="fest-date">27-29</td>
+              <td><img src="images/p3_yutm.jpg" width="200" height="265" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный конкурс фестиваль детского и юношеского творчества<br><strong>«ЮНОЕ ДАРОВАНИЕ МОСКОВИИ»</strong><br>
+                проходящий под девизом<br><em>«От улицы до сцены один шаг»</em>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:festival-ydm@mail.ru">festival-ydm@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/pol-un-dar.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- НОЯБРЬ 14-16 (ПЬЕДЕСТАЛ) -->
+            <tr>
+              <td class="fest-date">НОЯБРЬ</td>
+              <td class="fest-date">27-29</td>
+              <td><img src="images/p-ed.png" width="200" height="145" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«МУЗЫКАЛЬНЫЙ ПЬЕДЕСТАЛ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/pol-muz-pedestal.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- НОЯБРЬ 14-16 (ОСЕННИЙ ГРАНД) -->
+            <tr>
+              <td class="fest-date">НОЯБРЬ</td>
+              <td class="fest-date">27-29</td>
+              <td><img src="images/p3_osenniygrand.jpg" width="200" height="195" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«ОСЕННИЙ ГРАНД»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/осеннийгранд.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- НОЯБРЬ 28 (МИР ДАРОВАНИЙ) -->
+            <tr>
+              <td class="fest-date">НОЯБРЬ</td>
+              <td class="fest-date"><a name="декабрь"></a>27</td>
+              <td><img src="images/p3_mirdarovaniy.jpg" width="200" height="205" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный конкурс - фестиваль детского и юношеского творчества<br><strong>«МИР ДАРОВАНИЙ»</strong><br>
+                проходящий под девизом<br><em>«От улицы до сцены один шаг»</em>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:festival-ydm@mail.ru">festival-ydm@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/мирдарований.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ДЕКАБРЬ 5 -->
+            <tr>
+              <td class="fest-date">ДЕКАБРЬ</td>
+              <td class="fest-date">4</td>
+              <td><img src="images/p3_zvezda2.jpg" width="200" height="200" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский многожанровый конкурс - фестиваль<br><strong>«ТЫ - ЗВЕЗДА!»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/тызвезда.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ДЕКАБРЬ 12 -->
+            <tr>
+              <td class="fest-date">ДЕКАБРЬ</td>
+              <td class="fest-date">11</td>
+              <td><img src="images/p3_snimok1.jpg" width="200" height="196" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый Международный конкурс - фестиваль<br><strong>Юные Таланты</strong><br>
+                АРТ-ФЕСТИВАЛЬ<br><strong>«АРТ - СИМФОНИЯ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/артсимфония.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ДЕКАБРЬ 19 (МЕГА ГРАНД) -->
+            <tr>
+              <td class="fest-date">ДЕКАБРЬ</td>
+              <td class="fest-date">18</td>
+              <td><img src="images/p3_snimok-1-.jpg" width="200" height="195" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный Многожанровый Конкурс-Фестиваль<br>для детей и педагогов<br><strong>«МЕГА ГРАНД»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/мегагранд.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ДЕКАБРЬ 19-21 (МЫ ДЕТИ ТВОИ) -->
+            <tr>
+              <td class="fest-date">ДЕКАБРЬ</td>
+              <td class="fest-date">18-20</td>
+              <td><img src="images/p3_myidetitvoirossiya.jpg" width="200" height="141" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский конкурс - фестиваль<br><strong>«МЫ ДЕТИ ТВОИ, РОССИЯ»</strong><br>
+                Проходящий под девизом<br><em>«Равные среди равных»</em>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/pol-deti-ross.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ДЕКАБРЬ 19-21 (ОЛИМП) -->
+            <tr>
+              <td class="fest-date">ДЕКАБРЬ</td>
+              <td class="fest-date">18-20</td>
+              <td><img src="images/p3_zvezdnyiyolimp.jpg" width="200" height="203" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«ЗВЕЗДНЫЙ ОЛИМП»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/pol-zv-olimp.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ДЕКАБРЬ 19-21 (РОЖДЕСТВЕНСКИЙ) -->
+            <tr>
+              <td class="fest-date">ДЕКАБРЬ</td>
+              <td class="fest-date">18-20</td>
+              <td><img src="images/p3_rojdestvenskiygrand.jpg" width="200" height="197" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«РОЖДЕСТВЕНСКИЙ ГРАНД»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/рождественскийгранд.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ЯНВАРЬ 2 -->
+            <tr>
+              <td class="fest-date">ЯНВАРЬ</td>
+              <td class="fest-date"><a name="январь"></a>2</td>
+              <td><img src="images/p3_155rtold.jpg" width="200" height="188" alt="" border="0"></td>
+              <td class="fest-title">
+                Евразийский Международный конкурс - фестиваль<br><strong>«GRAND EURASIA»</strong>
+                <span class="fest-city">Абхазия<br>г. Гагра</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/грандевразияянв.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ЯНВАРЬ 3-4 -->
+            <tr>
+              <td class="fest-date">ЯНВАРЬ</td>
+              <td class="fest-date">3</td>
+              <td><img src="images/p3_spos2.jpg" width="200" height="204" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«STAR OF EUROPE»</strong>
+                <span class="fest-city">Испания<br>о. Тенерифе</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/starofeuropeянв.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ЯНВАРЬ 9 -->
+            <tr>
+              <td class="fest-date">ЯНВАРЬ</td>
+              <td class="fest-date">8</td>
+              <td><img src="images/p3_3.jpg" width="200" height="203" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский многожанровый конкурс - фестиваль<br><strong>«ТАЛАНТЫ РОССИИ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/талантыроссии.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ЯНВАРЬ 16 -->
+            <tr>
+              <td class="fest-date">ЯНВАРЬ</td>
+              <td class="fest-date">15</td>
+              <td><img src="images/p3_10.jpg" width="200" height="188" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый Международный конкурс - фестиваль<br><strong>Юные Таланты</strong><br>
+                АРТ-ФЕСТИВАЛЬ<br><strong>«АРТ - ТАЛАНТ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/артталант.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ЯНВАРЬ 23 -->
+            <tr>
+              <td class="fest-date">ЯНВАРЬ</td>
+              <td class="fest-date">22</td>
+              <td><img src="images/p3_4.jpg" width="200" height="196" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный Многожанровый Конкурс-Фестиваль<br>для детей и педагогов<br><strong>«МУЗЫКАЛЬНЫЙ ГРАНД»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/музыкальныйгранд.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ЯНВАРЬ/ФЕВРАЛЬ 30-1 -->
+            <tr>
+              <td class="fest-date">ЯНВАРЬ</td>
+              <td class="fest-date">29-31</td>
+              <td><img src="images/p3_yunyietalantyi.jpg" width="200" height="186" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/юныеталанты.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ЯНВАРЬ/ФЕВРАЛЬ 30-1 (СПОРТ) -->
+            <tr>
+              <td class="fest-date">ЯНВАРЬ</td>
+              <td class="fest-date">29-31</td>
+              <td><img src="images/p3_osporttyijizn-.jpg" width="200" height="102" alt="" border="0"></td>
+              <td class="fest-title">
+                В рамках Всероссийского конкурса - фестиваля<br><strong>«МЫ ДЕТИ ТВОИ, РОССИЯ»</strong>,<br>
+                проходящего под девизом<br><em>«Равные среди равных»</em><br>
+                проходит конкурс – фестиваль<br><strong>«О СПОРТ, ТЫ ЖИЗНЬ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00
+              </td>
+            </tr>
+
+            <!-- ЯНВАРЬ 30 -->
+            <tr>
+              <td class="fest-date">ЯНВАРЬ</td>
+              <td class="fest-date"><a name="февраль"></a>29</td>
+              <td><img src="images/p3_5.jpg" width="200" height="188" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский многожанровый конкурс - фестиваль<br><strong>«ЗВЕЗДНАЯ РОССИЯ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/звезднаяроссия.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ФЕВРАЛЬ 6 -->
+            <tr>
+              <td class="fest-date">ФЕВРАЛЬ</td>
+              <td class="fest-date">5</td>
+              <td><img src="images/p3_6.jpg" width="200" height="203" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный конкурс - фестиваль детского и юношеского творчества<br><strong>«ЭСТАФЕТА ИСКУССТВ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:festival-ydm@mail.ru">festival-ydm@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/эстафетаискусств.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ФЕВРАЛЬ 13 -->
+            <tr>
+              <td class="fest-date">ФЕВРАЛЬ</td>
+              <td class="fest-date">12</td>
+              <td><img src="images/p3_7.jpg" width="200" height="196" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый Международный конкурс - фестиваль<br><strong>Юные Таланты</strong><br>
+                АРТ-ФЕСТИВАЛЬ<br><strong>«ПЛАНЕТА - АРТ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/планетаарт.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ФЕВРАЛЬ 20-22 (ЗВЕЗДНЫЙ ПУТЬ) -->
+            <tr>
+              <td class="fest-date">ФЕВРАЛЬ</td>
+              <td class="fest-date">12-14</td>
+              <td><img src="images/p3_zvezdnyiyput-.jpg" width="200" height="208" alt="" border="0"></td>
+              <td class="fest-title">
+                В рамках Международного конкурса - фестиваля детского и юношеского творчества<br><strong>«ЮНОЕ ДАРОВАНИЕ МОСКОВИИ»</strong><br>
+                проводится конкурс - фестиваль<br><strong>«ЗВЕЗДНЫЙ ПУТЬ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:festival-ydm@mail.ru">festival-ydm@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/pol-zvezdn-put-24.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ФЕВРАЛЬ 20-22 (ФЕЕРИЯ) -->
+            <tr>
+              <td class="fest-date">ФЕВРАЛЬ</td>
+              <td class="fest-date">12-14</td>
+              <td><img src="images/p3_muzyikal-nayafeeriya.jpg" width="200" height="202" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«МУЗЫКАЛЬНАЯ ФЕЕРИЯ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/pol-muz-feer.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ФЕВРАЛЬ 20-22 (МЕЧТЫ) -->
+            <tr>
+              <td class="fest-date">ФЕВРАЛЬ</td>
+              <td class="fest-date">12-14</td>
+              <td><img src="images/p3_grandmechtyi.jpg" width="200" height="219" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«ГРАНД МЕЧТЫ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00
+              </td>
+            </tr>
+
+            <!-- ФЕВРАЛЬ 20 (ЗВЕЗДНЫЙ ГРАНД) -->
+            <tr>
+              <td class="fest-date">ФЕВРАЛЬ</td>
+              <td class="fest-date">19</td>
+              <td><img src="images/p3_8.jpg" width="200" height="200" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный Многожанровый Конкурс-Фестиваль<br>для детей и педагогов<br><strong>«ЗВЕЗДНЫЙ ГРАНД»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/звездныйгранд.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ФЕВРАЛЬ 27 -->
+            <tr>
+              <td class="fest-date">МАРТ</td>
+              <td class="fest-date"><a name="март"></a>5</td>
+              <td><img src="images/p3_9.jpg" width="200" height="200" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский многожанровый конкурс - фестиваль<br><strong>«НАСЛЕДИЕ РОССИИ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/наследиероссии.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МАРТ 6 -->
+            <tr>
+              <td class="fest-date">МАРТ</td>
+              <td class="fest-date">12</td>
+              <td><img src="images/p3_1-1-.jpg" width="200" height="198" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«АРТ - ФЕСТ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/артфест.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МАРТ 13 (СУПЕР ГРАНД) -->
+            <tr>
+              <td class="fest-date">МАРТ</td>
+              <td class="fest-date">19</td>
+              <td><img src="images/p3_2-1-.jpg" width="200" height="199" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«СУПЕР ГРАНД»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/супергранд.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МАРТ 13-15 (Я ТЫ ОН ОНА) -->
+            <tr>
+              <td class="fest-date">МАРТ</td>
+              <td class="fest-date">19-21</td>
+              <td><img src="images/p3_yatyionona.jpg" width="200" height="202" alt="" border="0"></td>
+              <td class="fest-title">
+                В рамках Всероссийского конкурса - фестиваля<br><strong>«МЫ ДЕТИ ТВОИ, РОССИЯ»</strong>,<br>
+                проходящего под девизом<br><em>«Равные среди равных»</em><br>
+                проходит конкурс – фестиваль<br><strong>«Я, ТЫ, ОН, ОНА»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/pol-y-t-on-ona.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МАРТ 13-15 (КАПИТОШИ) -->
+            <tr>
+              <td class="fest-date">МАРТ</td>
+              <td class="fest-date">19-21</td>
+              <td><img src="images/p3_kapitoshi.jpg" width="200" height="199" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«МУЗЫКАЛЬНЫЕ КАПИТОШИ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00
+              </td>
+            </tr>
+
+            <!-- МАРТ 13-15 (ВЕСЕННИЙ ГРАНД) -->
+            <tr>
+              <td class="fest-date">МАРТ</td>
+              <td class="fest-date">19-21</td>
+              <td><img src="images/p3_vesenniygrand.jpg" width="200" height="202" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«ВЕСЕННИЙ ГРАНД»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:festival-ydm@mail.ru">festival-ydm@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/весеннийгранд.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МДТР СОЧИ -->
+            <tr>
+              <td class="fest-date">МАРТ</td>
+              <td class="fest-date"><a name="апрель"></a>26</td>
+              <td><img src="images/p3_myidetitvoirossiya.jpg" width="200" height="141" alt="Мы дети твои, Россия" border="0"></td>
+              <td class="fest-title">
+                Всероссийский конкурс - фестиваль<br><strong>«МЫ ДЕТИ ТВОИ, РОССИЯ»</strong><br>
+                Проходящий под девизом<br><em>«Равные среди равных»</em>
+                <span class="fest-city">г. Сочи</span>
+              </td>
+              <td class="fest-contacts">
+                Заявки принимаются по эл.почте<br>строго по установленной форме:<br>e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Контактные телефоны:<br>+7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/мдтрсочи.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МИР МУЗЫКИ ЗВУКА И ТАНЦА -->
+            <tr>
+              <td class="fest-date">АПРЕЛЬ</td>
+              <td class="fest-date">2</td>
+              <td><img src="images/p3_356-1-.jpg" width="200" height="199" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный конкурс фестиваль детского и юношеского творчества
+                <br><strong>«МИР МУЗЫКИ, ЗВУКА И ТАНЦА»</strong><br>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                Заявки принимаются по эл.почте<br>строго по установленной форме:<br>e-mail: <a href="mailto:festival-ydm@mail.ru">festival-ydm@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00
+                <span class="fest-pos"><a href="DswMedia/мирмузыкизвукаитанца.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- НОВАЯ ЗВЕЗДА -->
+            <tr>
+              <td class="fest-date">АПРЕЛЬ</td>
+              <td class="fest-date">9</td>
+              <td><img src="images/p3_4-1-.jpg" width="200" height="199" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский многожанровый конкурс - фестиваль
+                <br><strong>«НОВАЯ ЗВЕЗДА»</strong><br>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                Заявки принимаются по эл.почте<br>строго по установленной форме:<br>e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00
+                <span class="fest-pos"><a href="DswMedia/новаязвезда.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ДЕБЮТ ТАЛАНТОВ -->
+            <tr>
+              <td class="fest-date">АПРЕЛЬ</td>
+              <td class="fest-date">16</td>
+              <td><img src="images/p3_5-1-.jpg" width="200" height="199" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый Международный конкурс - фестиваль <br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«ДЕБЮТ ТАЛАНТОВ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                Заявки принимаются по эл.почте<br>строго по установленной форме:<br>e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00
+                <span class="fest-pos"><a href="DswMedia/дебютталантов.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- АПРЕЛЬ 24-26 (РИТМЫ ПЛАНЕТЫ) -->
+            <tr>
+              <td class="fest-date">АПРЕЛЬ</td>
+              <td class="fest-date">23-25</td>
+              <td><img src="images/p3_ritmyiplanetyi.jpg" width="200" height="120" alt="" border="0"></td>
+              <td class="fest-title">
+                В рамках Международного конкурса - фестиваля детского и юношеского творчества<br><strong>«ЮНОЕ ДАРОВАНИЕ МОСКОВИИ»</strong><br>
+                проводится конкурс - фестиваль<br><strong>«РИТМЫ ПЛАНЕТЫ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:festival-ydm@mail.ru">festival-ydm@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/pol-ritm-p.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- АПРЕЛЬ 24-26 (НОВОЕ ПОКОЛЕНИЕ) -->
+            <tr>
+              <td class="fest-date">АПРЕЛЬ</td>
+              <td class="fest-date">23-25</td>
+              <td><img src="images/p3_novoepokolenie.jpg" width="200" height="68" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«НОВОЕ ПОКОЛЕНИЕ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/новоепоколение.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- АПРЕЛЬ 24-26 (ГРАНД ДЕБЮТ) -->
+            <tr>
+              <td class="fest-date">АПРЕЛЬ</td>
+              <td class="fest-date">23-25</td>
+              <td><img src="images/p3_granddebyut.jpg" width="200" height="200" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«ГРАНД ДЕБЮТ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/pol-vesen-grand-24.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- АПРЕЛЬ 24 (ГРАНД ЭСТАФЕТ) -->
+            <tr>
+              <td class="fest-date">АПРЕЛЬ</td>
+              <td class="fest-date">23</td>
+              <td><img src="images/p3_6-1-.jpg" width="200" height="206" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«ГРАНД ЭСТАФЕТ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/грандэстафет.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МАЙ 1 -->
+            <tr>
+              <td class="fest-date">АПРЕЛЬ</td>
+              <td class="fest-date"><a name="май"></a>30</td>
+              <td><img src="images/p3_155rtold.jpg" width="200" height="188" alt="" border="0"></td>
+              <td class="fest-title">
+                Евразийский Международный конкурс - фестиваль<br><strong>«GRAND EURASIA»</strong>
+                <span class="fest-city">Абхазия<br>г. Гагра</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/grandeurasia.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МАЙ 8 -->
+            <tr>
+              <td class="fest-date">МАЙ</td>
+              <td class="fest-date">7</td>
+              <td><img src="images/p3_7-1-.jpg" width="200" height="180" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский многожанровый конкурс - фестиваль<br><strong>«СУПЕР РОССИЯ»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/суперроссия.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МАЙ 15 -->
+            <tr>
+              <td class="fest-date">МАЙ</td>
+              <td class="fest-date">14</td>
+              <td><img src="images/p3_8-1-.jpg" width="200" height="198" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«ЗВЕЗДНЫЙ КАЛЕЙДОСКОП»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/звёздныйкалейдоскоп.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МАЙ 22-24 (ЗВЕЗДА УДАЧИ) -->
+            <tr>
+              <td class="fest-date">МАЙ</td>
+              <td class="fest-date">21-23</td>
+              <td><img src="images/p3_zvezdaudachi.jpg" width="200" height="287" alt="" border="0"></td>
+              <td class="fest-title">
+                В рамках Всероссийского конкурса - фестиваля<br><strong>«МЫ ДЕТИ ТВОИ, РОССИЯ»</strong>,<br>
+                проходящего под девизом<br><em>«Равные среди равных»</em><br>
+                проходит конкурс – фестиваль<br><strong>«ЗВЕЗДА УДАЧИ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00
+              </td>
+            </tr>
+
+            <!-- МАЙ 22-24 (ПОЛЕТ ФАНТАЗИИ) -->
+            <tr>
+              <td class="fest-date">МАЙ</td>
+              <td class="fest-date">21-23</td>
+              <td><img src="images/p3_poletfantazii.jpg" width="200" height="262" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«ПОЛЕТ ФАНТАЗИИ»</strong>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00
+              </td>
+            </tr>
+
+<!--            &lt;!&ndash; МАЙ 22-24 (ГРАНД НАДЕЖДА)&ndash;&gt;-->
+<!--            <tr>-->
+<!--              <td class="fest-date">МАЙ</td>-->
+<!--              <td class="fest-date">22-24</td>-->
+<!--              <td><img src="images/p3_nrandnadejda.jpg" width="200" height="200" alt="" border="0"></td>-->
+<!--              <td class="fest-title">-->
+<!--                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«ГРАНД НАДЕЖДА»</strong>-->
+<!--                <span class="fest-city">г. Москва</span>-->
+<!--              </td>-->
+<!--              <td class="fest-contacts">-->
+<!--                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>-->
+<!--                Тел: +7 (999) 99-245-00<br>-->
+<!--                <a href="#" onclick="downloadBoth()" style="cursor: pointer"><img src="images/polozhenie.png" alt="Положение" border="0"></a>-->
+<!--              </td>-->
+<!--            </tr>-->
+
+            <!-- МАЙ 22-24 (ГРАНД НАДЕЖДА) -->
+            <tr>
+              <td class="fest-date">МАЙ</td>
+              <td class="fest-date">21-23</td>
+              <td><img src="images/p3_nrandnadejda.jpg" width="200" height="200" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«ГРАНД НАДЕЖДА»</strong>-->
+               <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/гранднадежда.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МАЙ 22 (ГРАНД ТАЛАНТА) -->
+            <tr>
+              <td class="fest-date">МАЙ</td>
+              <td class="fest-date">21</td>
+              <td><img src="images/p3_9-1-.jpg" width="200" height="188" alt="" border="0"></td>
+              <td class="fest-title">
+                Международный многожанровый конкурс-фестиваль<br>для детей и педагогов<br><strong>«ГРАНД ТАЛАНТА»</strong>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/грандталанта.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ИЮНЬ 1 -->
+            <tr>
+              <td class="fest-date">ИЮНЬ</td>
+              <td class="fest-date"><a name="июнь"></a>1</td>
+              <td><img src="images/p3_myidetitvoirossiya.jpg" width="200" height="141" alt="" border="0"></td>
+              <td class="fest-title">
+                Всероссийский конкурс - фестиваль<br><strong>«МЫ ДЕТИ ТВОИ, РОССИЯ»</strong><br>
+                Проходящий под девизом<br><em>«Равные среди равных»</em>
+                <span class="fest-city">г. Москва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:dr-fest@mail.ru">dr-fest@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/мыдетитвоироссия.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- МАЙ 29 (ЖЕМЧУЖНЫЙ БЕРЕГ) -->
+            <tr>
+              <td class="fest-date">МАЙ</td>
+              <td class="fest-date">28</td>
+              <td><img src="images/p3_jemchujnyiybereg.jpg" width="200" height="130" alt="" border="0"></td>
+              <td class="fest-title">
+                В рамках международного многожанрового конкурса-фестиваля для детей и педагогов<br><strong>«ГРАНД НАДЕЖДА»</strong><br>
+                Арт форум<br><strong>«ЖЕМЧУЖНЫЙ БЕРЕГ»</strong>
+                <span class="fest-city">Конкурс в Болгарии</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:grand-festival@mail.ru">grand-festival@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/жемчужныйберег.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ИЮНЬ 5 (АДРИАТИКИ) -->
+            <tr>
+              <td class="fest-date">ИЮНЬ</td>
+              <td class="fest-date">4</td>
+              <td><img src="images/adriatika.jpg" width="200" height="200" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«СОЛНЦЕ АДРИАТИКИ»</strong>
+                <span class="fest-city">Черногория<br>г. Будва</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/солнцеадриатики.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            <!-- ИЮНЬ 7 (GOLD OF EUROPE) -->
+            <tr>
+              <td class="fest-date">ИЮНЬ</td>
+              <td class="fest-date">6</td>
+              <td><img src="images/goldofeurope.jpg" width="200" height="200" alt="" border="0"></td>
+              <td class="fest-title">
+                Многожанровый международный конкурс-фестиваль<br><strong>«ЮНЫЕ ТАЛАНТЫ»</strong><br>
+                Арт-фестиваль<br><strong>«GOLD OF EUROPE»</strong>
+                <span class="fest-city">Испания<br>о. Тенерифе</span>
+              </td>
+              <td class="fest-contacts">
+                e-mail: <a href="mailto:star-europe@mail.ru">star-europe@mail.ru</a><br>
+                Тел: +7 (999) 99-245-00<br>
+                <span class="fest-pos"><a href="DswMedia/goldofeurope.doc" target="_blank"><img src="images/polozhenie.png" alt="Положение"></a></span>
+              </td>
+            </tr>
+
+            </tbody>
+          </table>
+        </div></td></tr>
+        <tr><td id="link" valign="bottom" colspan="2">
+          <table cellspacing="0" cellpadding="4"><tbody><tr>
+            <td id="link_back2"></td>
+            <td id="top_link"><div class="top_link"><a href="#">Вверх</a></div></td>
+            <td id="link_next2"></td>
+            <td id="print2"></td>
+          </tr></tbody></table>
+        </td></tr>
+        </tbody></table>
+      </td>
+    </tr>
+
+    <!-- Футер -->
+    <tr><td class="btm" colspan="2">
+      <table cellspacing="0" cellpadding="0" width="100%"><tbody>
+      <tr><td id="menu_bottom" colspan="2"></td></tr>
+      <tr><td id="footer" colspan="2"><div id="footer_text">
+        <p align="center">ФЕСТИВАЛИ.ДЕТИ | По вопросам сотрудничества: <a href="mailto:vse-festivali@mail.ru">vse-festivali@mail.ru</a> | ФЕСТИВАЛИ.МОСКВА</p>
+        <p align="center"><a href="p35aa1.html" page="35">политика конфиденциальности</a></p>
+        <!-- Счетчики -->
+        <p align="center">
+          <a href="https://metrika.yandex.ru/stat/?id=4052425&from=informer" target="_blank" rel="nofollow"><img src="informer/4052425/3_1_FFFFFFFF_EEEEEEFF_0_pageviews" style="width:88px; height:31px; border:0;" alt="Яндекс.Метрика"></a>
+        </p>
+      </div></td></tr>
+      <tr><td id="our" colspan="2">Дата последнего обновления страницы 02.03.2026</td></tr>
+      </tbody></table>
+    </td></tr>
+    </tbody>
+  </table>
+</center>
+</body>
+</html>

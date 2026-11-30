@@ -1,0 +1,433 @@
+/************** структура шаблона *****************
+- body - в файле  scin/teg.css
+		body.main - окна новостей и прочего
+	*main | class=main id=main - основное поле построения шаблона
+		* class=head - шапка сайта, содержит заголовок сайта, может содержать верхнее и среднее меню
+			 *id=zagol	- заголовок сайта
+					 + id=name_div
+
+		* id=left - лкевая колонка
+		* id=content - ячейка, содержащая контент страницы
+		* id=right - правая колонка
+						 
+		* id=menu_top - верхнее меню 
+		* id=menu_middle - среднее меню
+		* id=menu_left - левое меню 
+			- id=left_top - надстройка над левым меню
+		* id="menu_right" - правое меню
+			- id=right_top - надстройка над правым меню
+		* id=menu_bottom - нижнее меню
+
+		* id=text   - поле садержания страницы
+		 	 + class=pagename_div - заголовок страницы, если не прописано в шаблоне, генерится внутри #text, но можно указать место в самом шаблоне
+			 + id="pagename" - используется если заголовок страницы вынесен из поля #text
+			 + id=text_div - текст универсальной страницы
+		
+		* id=anons_1,  id=anons_2 - поля анонсов
+		* id=l_search - поле поиска, если не прописано в шаблоне, генерится в левом меню, но можно указать место в самом шаблоне
+			 + class=search_b - кнопка поиска
+			 + class=search_t - текстовое поле поиска
+		* id=link - поле быстрой навигации
+			 + id=link_back,  id=link_back2 - кнопки назад
+			 + id=link_next, id=link_next2 - кнопки вперед
+			 + id=print1, id=print2 - кнопки Печать
+			 + id=top_link - кнопка вверх
+		 * id=footer - футер
+		 	 + id=footer_text - текст футера
+		 * id=our - копирайт
+****************************************************
+font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+**************************************************
+!!! все фоны должны находиться в папке pic !!! 
+**************************************************/
+
+body.main{
+    background-image: none;
+	height: 100%; 
+	width: 100%;
+	padding: 10px;
+	text-align: left;
+	background-color: none;
+}
+#main{
+	background-color: none;
+  font-family: Arial, Verdana, Helvetica, sans-serif;
+	font-size: 10pt;
+	height: 100%;
+	border: 0;
+    width: 100%;
+}
+/********************* ШАПКА *********************/
+
+.head{
+	background-color: #a9ca48;
+    background-image: url(scin/pic/logo.png);
+    background-position: left top;
+    background-repeat: no-repeat;
+	/*background-color: #e6dfc2;*/
+	text-align: center;
+    height: 230px;
+	font-weight: bold;
+	
+	
+    /*border-bottom: 1px solid #fff;*/
+
+}
+.hd{
+	/*background-image:url(scin/pic/swatch.png);
+	background-color: #ded7d1;*/
+	
+}
+.head-td{
+	
+	height:50px;
+	border-bottom: 1px solid #fff;
+}
+#zagol{
+    /*min-height: 200px;*/
+	text-align: left;
+    /*width: 100%;*/
+	vertical-align: middle;
+    margin: 10px 0px 0px 50px;
+	/*color: #508902;*/
+	
+	padding:20px;
+	background-image: url(scin/pic/children.png);
+	background-position:bottom right;
+	background-repeat: no-repeat;
+	background-color: #a9ca48;
+	
+	
+}
+
+#visually_style{
+vertical-align: bottom;
+height: 100px;
+padding: 0 0 3 0;
+left:0px; 
+}
+#name_div{
+	vertical-align: bottom;
+	font-size: 18pt;
+	font-weight: bold;
+	margin: 20 200 0 10;
+	color: #404040;
+	
+	
+}
+
+#name_div p, #name_div td{/*нельзя указывать ширину*/
+	color: #404040;
+	font-size: 18pt;
+	margin: 3px;
+	font-weight: bold;
+}
+#visually_style{
+float:right;
+height: 50px;
+padding: 10 0 3 0; 
+}
+#visually_style a{
+text-decoration: none;
+}
+/*************** КОЛОНКИ ****************/
+#left{
+	vertical-align: top;
+    text-align: left;
+	/*min-width:240px;*/
+	padding: 0 5px;
+	/*background-image: url(scin/pic/left-bg.jpg);*/
+	background-color:#fbb488;
+
+}
+#content{
+	vertical-align: top;
+	width: 100%;
+	height: 100%;
+    text-align: left;
+	background-color: rgb(255, 255, 255);
+  /*background-image: url(scin/pic/bg-content.png);*/
+  background-position: bottom right;
+  background-repeat: repeat;
+  border-left: 1px solid #fff;
+  border-right: 1px solid #fff;
+  
+}
+#right{
+	vertical-align: top;
+    width: 180px; /*expression((document.body.offsetWidth  - 725)/2 + "px");*/
+    text-align: left;
+	padding: 0 15px 0 0;
+}
+.btm{
+    background-color: #b7556a;
+	background-position: right bottom;
+	background-repeat: repeat-x;
+    /*background-image: url(scin/pic/footer.jpg);*/
+    background-position: top left;
+    background-repeat: repeat-x;
+	border-top: 1px solid #fff;
+	/*position: fixed;
+	width: 100%;
+	bottom:0;*/
+
+}
+
+
+/********************* МЕНЮШКИ *********************/
+
+/* Заполняются в ЭТОМ файле если должны отображаться 
+как декоративные элементы независимо от присутсвия 
+данного вида на странице и типа данного меню */
+ .before_top{
+	/* background-image: url(scin/pic/footer-t.png);*/
+    background-repeat: repeat-x;
+    background-position: bottom;
+	background-color:#336699;
+	min-height:26px;
+	
+	
+}
+.gormenu{
+  background-color: #b7556a;
+  /*background-image: url(scin/pic/footer-t.gif);*/
+     background-repeat: repeat-x;
+     background-position: bottom;
+	 min-height: 30px;
+	 border-bottom: 1px solid #fff;
+	 border-top: 1px solid #fff;
+	 
+}
+
+
+#menu_top{
+	/*float:left;*/
+	margin: 0;
+	/*padding: 0 0 0 200;
+    background-image: url(scin/pic/menu_gor.jpg);
+    background-repeat: repeat-x;
+    background-position: top;*/
+  /*background-image: url(scin/pic/footer.gif);
+     background-repeat: repeat-x;
+     background-position: top;*/
+	 min-height: 10px;
+	  border-bottom: 1px solid #fff;
+	  empty-cells:show;
+}
+	/*border:solid;
+	border-color:#fff;
+	border-width: 1px;
+}
+#menu_top ul li{
+border-width: 1px;
+}*/
+/*--------------------------------------------*/
+#menu_middle{
+	margin: 0;
+	/*background-image: url(scin/pic/footer.gif);*/
+     background-repeat: repeat-x;
+     background-position: top;
+	 min-height: 10px;
+	 border-bottom: 1px solid #fff;
+	 border-top: 1px solid #fff;
+
+}
+/*--------------------------------------------*/
+#menu_left{
+  width: 200px;
+  vertical-align: Top;
+  margin: 0;
+  
+}
+#left-notswap-menu{
+  	width: 200px;
+	vertical-align: Top;
+  margin: 0;
+}
+#left-swap-menu {
+	width: 200px;
+	vertical-align: Top;
+  margin: 0;
+}
+#menu_left *{
+    margin: 0;
+    /*padding: 3px 0 3px 0;*/
+	list-style:none;
+	color: #404040;
+	}
+#menu_left a:hover{
+ color: #669900;
+}
+
+#menu_left a:#left-current{
+ 	color: #669900;
+}
+#menu_left_top{}
+.menu_line_vert{}
+.menu_line_vert2{}
+/*--------------------------------------------*/
+#menu_right{
+    width: 180px;
+	vertical-align: Top;
+    margin: 0;
+}
+#menu_right *{
+    margin: 0;
+    padding: 0;
+}
+#menu_right_top{}
+.menu_right_vert{}
+.menu_right_vert2{}
+/*--------------------------------------------*/
+#menu_bottom{
+}
+
+/********************* КОНТЕНТ *********************/
+#pagename{
+  background-image: none;
+  background-position: bottom left;
+  background-repeat: no-repeat;
+  padding: 5px 5px 0 70px
+}
+.pagename_div, .pagename_div p,.pagename_div td{
+	font-size: 20pt;
+	margin: 2px;
+	padding: 10px 0 3px 0;
+	color: #404040;
+	}
+.pagename_div H1{
+	color:#483d3c;
+	font-style:italic;
+	}
+
+#text{
+    color: #000;
+	height: 100%;
+	padding: 0 10px 0 20px;
+	vertical-align: top;
+	width: 100%;
+}
+#text *{
+}
+#text_div{
+	height: 100%;
+}
+/********************* ДОП. ЭЛЕМЕНТЫ *********************/
+#anons_1{
+	height: 100%;
+	vertical-align: top;
+	color: #404040;
+	padding: 8px;
+	font-size: 10pt;
+    padding-top: 30px;
+	width:200px;
+}
+#anons_2{
+	height: 100%;
+	vertical-align: top;
+	color: #404040;
+	padding: 8px;
+	font-size: 10pt;
+    padding-top: 30px;
+}
+#anons_1 *{
+	font-size: 10pt;
+}
+#anons_2 *{
+	font-size: 10pt;
+}
+
+#l_search{
+	/*background-image: url(scin/pic/search.png);
+     background-repeat: no-repeat;
+     background-position: left;*/
+	text-align: left;
+	padding: 0px 0 1px 10px;
+	min-height:26px;
+	vertical-align:bottom;
+	cursor: text;
+	/*width:220px;*/
+}
+#search{
+/*background-color: #2e968d;*/
+  /*background-image: url(scin/pic/footer.gif);*/
+     background-repeat: repeat-x;
+     background-position: top;
+	 padding: 0 5 0 10px;
+	 min-height: 10px;
+	 width:230px;
+	 border-bottom: 1px solid #fff;
+	 border-top: 1px solid #fff;
+}
+.search_b{
+    border: 0;
+    /*background-image: url(scin/pic/menu_gor_select.jpg);
+    background-position: center;
+    background-repeat: repeat-x;*/
+    background-color: transparent;
+	color: #dddbda;
+	font-family: Arial, Verdana, Geneva, Helvetica, sans-serif;
+	font-size: 10pt;
+    padding: 0 0 5 20px;
+	font-weight: bold;
+	text-align: center;
+	margin: 4px 0 0 10px;
+	font-size: 10pt;
+background-image: url(scin/pic/search.png);
+background-position: top left;
+background-repeat: no-repeat;
+}
+.search_b:hover{
+	color:#fff;
+}
+.search_t{
+   border: 1px solid #404040;
+   background-color: #fff;
+	font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+    width: 110px;
+}
+
+#link{
+	text-align: right;
+	height: 1px;
+	padding: 3px 15px 3px 0;
+}
+#link table {
+	text-align: right;
+	float: right;
+}
+#link a{
+	color: #483d3c;
+	font-size: 10pt;
+	padding: 4px;
+	text-decoration: none;
+}
+#link a:hover{
+	color: #8c8371;
+}
+#link_back, #link_back2{}
+#link_next, #link_next2{}
+#print1, #print2{}
+#top_link{}
+
+#footer{
+
+}
+#footer_text{
+	font-size: 9pt;
+	margin: 10px;
+	padding: 0 10px 0 20px;
+	color: #fff;
+}
+
+#our{
+	color: #fff;
+	font-size: 7pt;
+	text-align: right;
+	height: 10px;
+	padding: 0 20px 6px 0;
+}
+#our *{
+	color: #fff;
+}

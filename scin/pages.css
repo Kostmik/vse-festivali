@@ -1,0 +1,97 @@
+/******************* Универсальная ***************************/
+text_div{}
+
+/************* текстовое поле в блочных страницах ********/
+.text{
+}
+
+/******************** Фотоальбом ********************/
+.foto_pic{ /** область изображения **/
+	background-color: #f2eded;
+	border: 1px solid #d9d0a9;
+	vertical-align: middle;
+	padding: 7px;
+}
+.foto_pic a{}
+.foto_pic img{
+	border: 1px solid #dadada;
+	background-color: #fff;
+}
+.foto_text{/** область текста, в том числе текстовые блоки-разделители **/
+	padding: 0 10px 20px 10px;
+}
+.foto_gor{/** разделитель строк фотоальбома  **/
+	margin: 2px;
+}
+.foto_vert{/** разделитель сещдицов фотоальбома  **/
+	margin: 2px;
+}
+/******************* Новости *******************/
+.data{ /** дата новости **/
+	color: #fafafa;
+    background-image: url(pic/menu_gor.jpg);
+    background-position: top;
+    background-repeat: repeat-x;
+	font-weight: bold;
+	padding: 0 5px 0 5px;
+	vertical-align: top;
+	border:1px solid #fff;
+}
+.newsname{ /** заголовок новости **/
+	font-weight: bold;
+}
+/******************** Словарь ********************/
+#news{}
+#news li{}
+/******************** Прайс ********************/
+.p_index{
+	padding: 0 6px 0 6px;
+}
+.p_name{
+	padding: 0 6px 0 6px;	
+}
+.p_price{
+	padding: 0 6px 16px 6px;	
+}
+.p_details{
+	padding: 0 6px 0 6px;	
+}
+.p_col{}
+/******************** Тесты ********************/
+
+/*---- используется в режиме редактирования для блоковой структуры -----*/
+
+.col1, .col1_sel, .col1_click,.col2, .col2_sel, .col2_click,.col3, .col3_sel, .col3_click,.col4, .col4_sel, .col4_click{
+
+	background-color: #FFFFAC;
+	height: 24px;
+	font-size: 10pt;
+	display: block;
+	cursor: default;
+	color: #333;
+	border: 1px solid #EFC98F;
+}
+.col1_sel,.col4_sel{
+	background-color: #FFF2AC;
+}
+.col2{
+	background-color: #FFF19D;
+}
+.col2_sel{
+	background-color: #FFED86;
+}
+.col3,.col3_sel{
+	background-color: #ECBD77;
+	font-weight: bold;
+}
+.col4{
+	border: 1px dotted;
+}
+.block{
+background-color: #FFFFB0;
+ border: 1px solid #FFE38C;
+}
+.block_select{
+background-color: #FFE38C;	
+ border: 1px solid #FFE38C;
+}
